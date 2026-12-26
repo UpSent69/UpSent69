@@ -1,4 +1,4 @@
-![UP SENT — BETWEEN HUMANITY AND MONSTERS](assets/banner.png)
+![UP SENT — BETWEEN HUMANITY AND MONSTERS](assets/tokyo-banner.png)
 
 <h2 align="center">UpSent</h2>
 <p align="center"><strong>Independent Developer</strong><br><em>Somewhere between creation and destruction.</em></p>
@@ -7,7 +7,7 @@
 
 ### About Me
 
-![UP SENT / DEVELOPER — Exploring software development. Building projects, experimenting with ideas and learning through creation. STATUS: ALWAYS BUILDING](assets/about.png)
+![UP SENT / DEVELOPER — Exploring software development. Building projects, experimenting with ideas and learning through creation. STATUS: ALWAYS BUILDING](assets/tokyo-about.png)
 
 ### Tech Stack
 
