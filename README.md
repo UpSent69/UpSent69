@@ -1,42 +1,38 @@
-![UPSENT — SYSTEM ONLINE · ACCESS GRANTED](boot.svg)
-![Initializing profile… Welcome, visitor. UPSent / Software Development](typing.svg)
+![UP SENT — BETWEEN HUMANITY AND MONSTERS](assets/banner.png)
 
-## `01 / IDENTITY`
+<h2 align="center">UpSent</h2>
+<p align="center"><strong>Independent Developer</strong><br><em>Somewhere between creation and destruction.</em></p>
 
-`root@upsent:~$ whoami`
+![](assets/divider.svg)
 
-**UPSent** · Software Development  
-Основной язык — **Python**. Интересуюсь бэкендом, SaaS и разработкой игр на **Godot**.
+### About Me
 
-## `02 / TECH STACK`
+```yaml
+UP SENT / DEVELOPER
 
-[![Python, Git, GitHub, Godot, HTML, CSS, JavaScript](stack.svg)](https://skillicons.dev)
+Exploring software development.
+Building projects, experimenting with ideas
+and learning through creation.
 
-## `03 / ACTIVE PROJECTS`
+STATUS: ALWAYS BUILDING
+```
 
-### [Checklist](https://github.com/UpSent69/Hackaton) · `Go / JavaScript / Qwen`
+### Tech Stack
 
-Складской учёт для трёх ресторанов. Приложение распознаёт поставки по фото и документам, отслеживает сроки годности партий и формирует стоп-лист.
+![Python, JavaScript, HTML, CSS, Git, GitHub](assets/stack.svg)
 
----
+### Selected Projects
 
-### [CampusFlow](https://github.com/UpSent69/CampusFlow) · `TypeScript / Go / Docker`
+[![Checklist — Tracks stock across three restaurants, reads delivery notes from photos and flags batches nearing expiry. Go   /   JavaScript   /   Qwen](assets/Hackaton.svg)](https://github.com/UpSent69/Hackaton)
 
-Афиша колледжа. Организаторы публикуют события, администраторы проверяют заявки, а студенты записываются на одобренные мероприятия.
+[![CampusFlow — A college event board where organizers submit events, moderators review them and students sign up. TypeScript   /   Go   /   Docker](assets/CampusFlow.svg)](https://github.com/UpSent69/CampusFlow)
 
----
+[![Toyota Mark II JZX100 — A single-page showcase of the Japanese sedan. Scrolling controls scene changes and transitions. JavaScript   /   Vite   /   GSAP   /   Lenis](assets/jzx100-site.svg)](https://github.com/UpSent69/jzx100-site)
 
-### [Toyota Mark II JZX100](https://github.com/UpSent69/jzx100-site) · `JavaScript / Vite / GSAP / Lenis`
+### GitHub Statistics
 
-Одностраничная витрина японского седана. Прокрутка управляет движением камеры, сменой кадров и паузами между сценами.
+[![Public repositories, stars, top languages by bytes, contribution graph and streaks over the displayed year](assets/stats.svg)](https://github.com/UpSent69?tab=repositories)
 
-## `04 / GITHUB ACTIVITY`
+![](assets/divider.svg)
 
-[![GitHub Stats · Top Languages · Contribution Graph](activity.svg)](https://github.com/UpSent69?tab=repositories)
-
-## `05 / CONNECTION`
-
-[GitHub · @UpSent69](https://github.com/UpSent69)　 `Telegram [ — ]`　 `Email [ — ]`
-<!-- Другие профессиональные контакты -->
-
-`root@upsent:~$ _`
+<p align="center"><code>UP SENT // END OF TRANSMISSION</code></p>
