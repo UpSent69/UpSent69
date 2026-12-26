@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="184" viewBox="0 0 1000 184">
+  <rect width="1000" height="184" fill="#0B0D10"/>
+  <rect width="7" height="184" fill="#8F1D2C"/>
+  <path transform="translate(40 44)" d="M14 66H3V49L21 45 37 29H65L80 44 94 48V66H84 M32 66H66 M21 45H80 M51 30V45 M32 66A9 9 0 1 1 14 66A9 9 0 1 1 32 66 M84 66A9 9 0 1 1 66 66A9 9 0 1 1 84 66" fill="none" stroke="#C1C5CB" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M167 30V154" stroke="#4B101B" stroke-width="2"/>
+  <text x="202" y="51" font-family="serif" font-size="37" fill="#E5E7EB">Toyota Mark II JZX100</text>
+  <path d="M920 54L948 26M925 26H948V49" fill="none" stroke="#9299A3" stroke-width="3"/>
+  <g font-family="sans-serif" font-size="24" fill="#E5E7EB">
+    <text x="202" y="93">A one-page gallery of the Mark II.</text>
+    <text x="202" y="123">Scroll to move between scenes.</text>
+  </g>
+  <text x="202" y="162" font-family="monospace" font-size="19" fill="#9299A3">JavaScript / Vite / GSAP / Lenis</text>
+</svg>

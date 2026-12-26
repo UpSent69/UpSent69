@@ -1,13 +1,13 @@
 ![UP SENT](assets/tokyo-skyline.png)
 
 <h2 align="center">UpSent</h2>
-<p align="center"><strong>Independent Developer</strong><br><em>Somewhere between creation and destruction.</em></p>
+<p align="center"><strong>Independent Developer</strong></p>
 
 ![](assets/divider.svg)
 
 ### About Me
 
-![UP SENT / DEVELOPER — Exploring software development. Building projects, experimenting with ideas and learning through creation. STATUS: ALWAYS BUILDING](assets/tokyo-about.png)
+![Python is my main language. I’m interested in backend development, SaaS and making games with Godot.](assets/tokyo-bio.png)
 
 ### Tech Stack
 
@@ -15,16 +15,14 @@
 
 ### Selected Projects
 
-[![Checklist — Tracks stock across three restaurants, reads delivery notes from photos and flags batches nearing expiry. Go   /   JavaScript   /   Qwen](assets/Hackaton.svg)](https://github.com/UpSent69/Hackaton)
+[![Checklist — Three restaurants track stock and expiry dates. Qwen reads delivery notes from photos. Go / JavaScript / Qwen](assets/Hackaton-card.svg)](https://github.com/UpSent69/Hackaton)
 
-[![CampusFlow — A college event board where organizers submit events, moderators review them and students sign up. TypeScript   /   Go   /   Docker](assets/CampusFlow.svg)](https://github.com/UpSent69/CampusFlow)
+[![CampusFlow — Organizers submit college events for review. Students browse approved events and sign up. TypeScript / Go / Docker](assets/CampusFlow-card.svg)](https://github.com/UpSent69/CampusFlow)
 
-[![Toyota Mark II JZX100 — A single-page showcase of the Japanese sedan. Scrolling controls scene changes and transitions. JavaScript   /   Vite   /   GSAP   /   Lenis](assets/jzx100-site.svg)](https://github.com/UpSent69/jzx100-site)
+[![Toyota Mark II JZX100 — A one-page gallery of the Mark II. Scroll to move between scenes. JavaScript / Vite / GSAP / Lenis](assets/jzx100-site-card.svg)](https://github.com/UpSent69/jzx100-site)
 
 ### GitHub Statistics
 
 [![Public repositories, stars, top languages by bytes, contribution graph and streaks over the displayed year](assets/stats.svg)](https://github.com/UpSent69?tab=repositories)
 
 ![](assets/divider.svg)
-
-<p align="center"><code>UP SENT // END OF TRANSMISSION</code></p>

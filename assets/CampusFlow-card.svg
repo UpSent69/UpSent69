@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="184" viewBox="0 0 1000 184">
+  <rect width="1000" height="184" fill="#0B0D10"/>
+  <rect width="7" height="184" fill="#8F1D2C"/>
+  <path transform="translate(40 44)" d="M10 19H86V86H10Z M10 39H86 M28 8V28 M68 8V28 M31 61L43 72 65 51" fill="none" stroke="#C1C5CB" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M167 30V154" stroke="#4B101B" stroke-width="2"/>
+  <text x="202" y="51" font-family="serif" font-size="37" fill="#E5E7EB">CampusFlow</text>
+  <path d="M920 54L948 26M925 26H948V49" fill="none" stroke="#9299A3" stroke-width="3"/>
+  <g font-family="sans-serif" font-size="24" fill="#E5E7EB">
+    <text x="202" y="93">Organizers submit college events for review.</text>
+    <text x="202" y="123">Students browse approved events and sign up.</text>
+  </g>
+  <text x="202" y="162" font-family="monospace" font-size="19" fill="#9299A3">TypeScript / Go / Docker</text>
+</svg>
