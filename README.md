@@ -7,15 +7,7 @@
 
 ### About Me
 
-```yaml
-UP SENT / DEVELOPER
-
-Exploring software development.
-Building projects, experimenting with ideas
-and learning through creation.
-
-STATUS: ALWAYS BUILDING
-```
+![UP SENT / DEVELOPER — Exploring software development. Building projects, experimenting with ideas and learning through creation. STATUS: ALWAYS BUILDING](assets/about.png)
 
 ### Tech Stack
 
