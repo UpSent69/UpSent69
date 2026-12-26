@@ -15,11 +15,11 @@
 
 ### Selected Projects
 
-[![Checklist — Three restaurants track stock and expiry dates. Qwen reads delivery notes from photos. Go / JavaScript / Qwen](assets/Hackaton-card.svg)](https://github.com/UpSent69/Hackaton)
+[![Checklist — Three restaurants track stock and expiry dates. Qwen reads delivery notes from photos. Go / JavaScript / Qwen](assets/Hackaton-ink.png)](https://github.com/UpSent69/Hackaton)
 
-[![CampusFlow — Organizers submit college events for review. Students browse approved events and sign up. TypeScript / Go / Docker](assets/CampusFlow-card.svg)](https://github.com/UpSent69/CampusFlow)
+[![CampusFlow — Organizers submit college events for review. Students browse approved events and sign up. TypeScript / Go / Docker](assets/CampusFlow-ink.png)](https://github.com/UpSent69/CampusFlow)
 
-[![Toyota Mark II JZX100 — A one-page gallery of the Mark II. Scroll to move between scenes. JavaScript / Vite / GSAP / Lenis](assets/jzx100-site-card.svg)](https://github.com/UpSent69/jzx100-site)
+[![Toyota Mark II JZX100 — A one-page gallery of the Mark II. Scroll to move between scenes. JavaScript / Vite / GSAP / Lenis](assets/jzx100-site-ink.png)](https://github.com/UpSent69/jzx100-site)
 
 ### GitHub Statistics
 
