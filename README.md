@@ -1,4 +1,4 @@
-![UP SENT — BETWEEN HUMANITY AND MONSTERS](assets/tokyo-banner.png)
+![UP SENT](assets/tokyo-skyline.png)
 
 <h2 align="center">UpSent</h2>
 <p align="center"><strong>Independent Developer</strong><br><em>Somewhere between creation and destruction.</em></p>
